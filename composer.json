@@ -1,0 +1,42 @@
+{
+    "name": "psc-acme/guard-cart",
+    "description": "Package guard-cart for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\GuardCart\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "doctrine/collections": "^2.0",
+        "aws/aws-sdk-php": "^3.332",
+        "symfony/messenger": "^7.0",
+        "symfony/mailer": "^7.0",
+        "league/commonmark": "^2.0",
+        "guzzlehttp/psr7": "^2.0",
+        "psc-acme/validator-order": "^1.0",
+        "psc-acme/decoder-order": "^1.0"
+    },
+    "require-dev": {
+        "mockery/mockery": "^1.6"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
